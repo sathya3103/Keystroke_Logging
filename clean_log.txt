@@ -1,0 +1,1 @@
+[KEY.CMD]note[KEY.CMD]no[KEY.CTRL_L]\x01[BACKSPACE][KEY.CTRL_L]\x01[BACKSPACE][KEY.CTRL_L]\x01[BACKSPACE][KEY.SHIFT_R]Hello, [KEY.SHIFT_R]I""m currently learning about keylogger system.[KEY.ESC][KEY.SHIFT_R]Hello, [KEY.SHIFT_R]I""m currently learning about keylogger system.[KEY.ESC]
